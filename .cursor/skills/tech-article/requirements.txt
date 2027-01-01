@@ -1,0 +1,3 @@
+# Most scripts use the Python 3 standard library only.
+# generate_cover.py needs Pillow.
+pillow>=10.0.0
